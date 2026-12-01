@@ -1,4 +1,4 @@
 # Imposter
 
-# 👉 [Öppna appen här](https://<användarnamn>.github.io/<repo-namn>/)
+# 👉 [Öppna appen här](https://mrsandman36.github.io/Imposter/))
 
